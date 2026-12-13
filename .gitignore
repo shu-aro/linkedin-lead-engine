@@ -1,0 +1,11 @@
+# browser session and everything the pipeline writes (real people's data stays local)
+user_data/
+*.csv
+*.jsonl
+*.log
+enrichment_state.json
+matches.md
+lead_urls.md
+leads_final.md
+__pycache__/
+.DS_Store
